@@ -10,7 +10,7 @@ app.use(express.json());
 
 // Helper to fetch details from SMC Insurance RTO API (Unmasked Data)
 async function fetchSMC(cleanPlate) {
-    const url = process.env.SMC_API_URL || "https://www.smcinsurance.com/central/centralcall/CallReqWithHeader";
+    const url = process.env.SMC_API_URL ;
     const headers = {
         "content-type": "application/json;charset=UTF-8",
         "accept": "application/json, text/plain, */*",
@@ -51,7 +51,7 @@ async function fetchSMC(cleanPlate) {
 
 // Helper to fetch unmasked mobile information from Vercel tg info API
 async function fetchMobile(cleanPlate) {
-    const baseUrl = process.env.MOBILE_API_URL || "https://num-tg-info-api.vercel.app/info";
+    const baseUrl = process.env.MOBILE_API_URL ;
     const url = `${baseUrl}?vehicle=${cleanPlate}`;
     try {
         console.log(`[Mobile API] Fetching number for plate: ${cleanPlate}`);
