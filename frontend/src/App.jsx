@@ -113,7 +113,7 @@ function App() {
     const regex = /^[A-Z]{2}[0-9]{2}[A-Z0-9]{3,7}$/;
     
     if (!regex.test(cleanPlate)) {
-      setSearchError('Format Incorrect. Use: RJ13CE0311');
+      setSearchError('Format Incorrect.');
       return;
     }
     
