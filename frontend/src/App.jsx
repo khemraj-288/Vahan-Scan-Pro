@@ -147,7 +147,7 @@ function App() {
 
   // Query Resolver
   const queryRTOBackend = async (cleanPlate) => {
-    const backendUrl = import.meta.env.VITE_API_URL || "http://localhost:5001";
+    const backendUrl = import.meta.env.VITE_API_URL ;
     const endpoint = `${backendUrl}/api/get_details`;
     
     const response = await fetch(endpoint, {
